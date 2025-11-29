@@ -175,7 +175,7 @@ export default function Home() {
                   REALITYでBathTimeRadioとして配信活動をしています。
                 </p>
                 <p className="text-slate-300 leading-relaxed text-lg">
-                  お風呂に入りながら、ゆったりとした時間を過ごすのが好きです。
+                  お風呂が好きで、スポーツは野球が好きです。
                   <br className="hidden md:block" />
                   <span className="text-cyan-300">REALITYでの配信</span>では、日常のことをお話ししています。
                 </p>
